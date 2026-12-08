@@ -1,0 +1,21 @@
+# Python 3.13 recommended; research environment: Python 3.13.9.
+# Core analytical libraries (versions recorded in the final notebook).
+numpy==2.3.4
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.7.2
+matplotlib==3.10.7
+threadpoolctl>=3.1,<4
+
+# Jupyter and interactive dashboard.
+notebook>=7,<8
+jupyterlab>=4,<5
+ipykernel>=6.29,<8
+ipython>=8,<10
+traitlets>=5.14,<6
+plotly>=6.3,<7
+ipywidgets>=8.1,<9
+anywidget>=0.9,<1
+
+# sqlite3, json, xml.etree.ElementTree and other standard-library
+# modules do not require installation via pip.
